@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/fastfood-website-redux/static/css/main.dca6db49.css",
+    "main.js": "/fastfood-website-redux/static/js/main.cc7f1cba.js",
+    "static/media/EN-header-background02.jpg": "/fastfood-website-redux/static/media/EN-header-background02.a82198eebfbfe9daa9da.jpg",
+    "index.html": "/fastfood-website-redux/index.html",
+    "main.dca6db49.css.map": "/fastfood-website-redux/static/css/main.dca6db49.css.map",
+    "main.cc7f1cba.js.map": "/fastfood-website-redux/static/js/main.cc7f1cba.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dca6db49.css",
+    "static/js/main.cc7f1cba.js"
+  ]
+}
