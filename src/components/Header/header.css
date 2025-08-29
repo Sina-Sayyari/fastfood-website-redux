@@ -1,0 +1,30 @@
+
+header{
+    height:200px;
+    background-image: url('../../assets/images/EN-header-background02.jpg');
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.nav-bar {
+  margin-top: -3% !important;
+}
+
+.header-banner {
+  background-image: url('../../assets/images/EN-header-background02.jpg');
+  height: 180px;         /* adjust as needed */
+  display: flex;         /* enable flex children */
+  justify-content: center; 
+  align-items: flex-start; 
+  padding-top: 1rem;     /* push content down a bit */
+}
+
+/* Inner div to constrain content to your layout width */
+.header-banner__inner {
+  width: 100%;           /* or max-width: 1140px; margin: 0 auto; */
+  display: flex;
+  justify-content: flex-end; /* push button to far right */
+  padding: 0 1rem;       /* optional horizontal padding */
+}
+

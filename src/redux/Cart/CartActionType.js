@@ -1,0 +1,4 @@
+export const ADD_TO_CART='ADD_TO_CART'
+export const INCREMENT_FOOD='INCREMENT_FOOD'
+export const DECREMENT_FOOD='DECREMENT_FOOD'
+export const DELETE_FOOD='DELETE_FOOD'

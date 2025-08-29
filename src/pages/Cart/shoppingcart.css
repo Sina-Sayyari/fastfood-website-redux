@@ -1,0 +1,27 @@
+.cart-item img {
+     max-width: 100px;
+     height: auto;
+ }
+
+ .quantity-input {
+     width: 50px;
+ }
+
+ .cart-summary {
+     background-color: #f8f9fa;
+     border-radius: 10px;
+ }
+
+ .imagebox{
+    height: 100px !important;
+    width: 100px !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+ }
+
+ .imagecart{
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center;
+ }
